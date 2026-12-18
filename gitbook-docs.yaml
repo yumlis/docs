@@ -1,0 +1,26 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Yumlis — Official Player Guide
+  structure:
+    - type: space
+      key: yumlis-en
+      title: English
+      path: en
+      default: true
+      content:
+        directory: ./en
+        language: en
+    - type: space
+      key: yumlis-ru
+      title: Русский
+      path: ru
+      content:
+        directory: ./ru
+        language: ru
+    - type: space
+      key: yumlis-fa
+      title: فارسی
+      path: fa
+      content:
+        directory: ./fa
+        language: fa
