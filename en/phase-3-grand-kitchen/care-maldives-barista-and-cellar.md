@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/phase-3-grand-kitchen/care-maldives-barista-and-cellar.md) · [🇮🇷 فارسی](../../fa/phase-3-grand-kitchen/care-maldives-barista-and-cellar.md)</sub>
+
+---
+
 # Stress-Free Care, Maldives, Barista & Cellar Wagon
 
 ![Sunny chef vacation at the Yumli-Maldives resort](../.gitbook/assets/yumli-maldives.webp)
@@ -48,6 +52,13 @@ Spend earned **`🪙 Yum Coins` (`$YUM`)** freely inside the Kitchen with zero f
 | 🍷 **Aged Wagon** | **`7 days`** | **`8%`** | Balanced mid-week delivery |
 | 🧀 **Chef's Gentle Convoy** *(player favorite!)* | **`14 days`** *(or **`5–10 days`** with a Yumshlen Hat!)* | **Only `2%`!** | Maximum coins kept — plus you can cancel a rolling convoy once every 24h for free to return `100%` of coins to your Kitchen! |
 
-{% hint style="success" %}
-**Fair Cellar Charter:** the core team and early partners have **`0%` tokens unlocked during Year 1** (locked under a strict 12-month cliff), ensuring the Grand Kitchen economy belongs to active players!
-{% endhint %}
+> [!TIP]
+> **Fair Cellar Charter:** the core team and early partners have **`0%` tokens unlocked during Year 1** (locked under a strict 12-month cliff), ensuring the Grand Kitchen economy belongs to active players!
+
+---
+
+<div align="center">
+
+[← 3-Finger Mastery: Levels, Stars, Tools & Album](three-fingers-progression.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Buddy Table, Restaurants, Yumshlen Hat & Favorite Cafes →](../seasons-and-city/friends-clans-yumshlen-and-cafes.md)
+
+</div>

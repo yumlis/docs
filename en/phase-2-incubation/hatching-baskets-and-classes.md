@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/phase-2-incubation/hatching-baskets-and-classes.md) · [🇮🇷 فارسی](../../fa/phase-2-incubation/hatching-baskets-and-classes.md)</sub>
+
+---
+
 # Hatching Yumlis, 5 Honey Baskets & Genesis Egg #1
 
 ![Hatching 3D Yumli Chefs inside a warm Nest](../.gitbook/assets/incubator-hatch.webp)
@@ -10,24 +14,17 @@ At the stroke of midnight on **Day 46**, the **Incubator** awakens across the Wo
 
 Hatching a Yumli inside an open Nest slot happens **instantly (under 1 second)** under the provably fair **🔮 Mystery Seal** — and once your new chef hops out, that cozy slot rests for **24 hours** (or resets immediately anytime for `+25 🍯`).
 
-{% stepper %}
-{% step %}
 ### Step 1: Place the Egg & Reinforce Twigs (`3 + 2 = 5 🍯`)
 
 * **`3 🍯 Nectar`** — gently places a fresh egg into an open Nest slot *(note: laying your first egg — and the start of Phase 2 — permanently retires the `up to 760 💎` Keeper return option on that Nest)*.
 * **`+2 🍯 Nectar`** — the **Reinforce Slot** checkbox (enabled by default), keeping twig strength at a pristine **`100%`**.
 
-{% hint style="warning" %}
-**Gardener's Tip:** keep the `+2 🍯` reinforcement checked! Unchecking it wears the slot down by `-20%` per hatch. Normal maintenance costs the same `2 🍯` per `20%`, whereas letting a slot fray all the way to `0%` requires a **`15 🍯`** full restoration instead of `10 🍯`.
-{% endhint %}
-{% endstep %}
+> [!WARNING]
+> **Gardener's Tip:** keep the `+2 🍯` reinforcement checked! Unchecking it wears the slot down by `-20%` per hatch. Normal maintenance costs the same `2 🍯` per `20%`, whereas letting a slot fray all the way to `0%` requires a **`15 🍯`** full restoration instead of `10 🍯`.
 
-{% step %}
 ### Step 2: Pick a Honey Basket & Chef Personality
 
 Choose **1 of 5 Honey Baskets** (higher baskets **replace** the base `5 🍯` feed rather than adding on top!) and optionally invite a specific chef class — the shell cracks immediately and your new Yumli leaps into the Kitchen!
-{% endstep %}
-{% endstepper %}
 
 ---
 
@@ -84,3 +81,11 @@ Every newly hatched Yumli arrives with 4 core attributes (**Appetite**, **Luck**
 * 🔵 **Rare:** `15–24` (`60–96` total), **`+2.0`** per level + `6.00` Pantry charge.
 * 🟣 **Epic:** `28–42` (`112–168` total), **`+3.0`** per level + `15.00` Pantry charge.
 * 🌟 **Legendary:** `50–75` (`200–300` total), **`+4.5`** per level + `40.00` Pantry charge!
+
+---
+
+<div align="center">
+
+[← The Honey Shop, 3D Spoons, Nest Fair & Gourmand-VIP](../phase-1-nest-tree/honey-shop-nest-fair-and-vip.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Rent-a-Nest, Housewarming Baskets & Chef Fair →](rent-a-nest-starter-baskets-and-fair.md)
+
+</div>

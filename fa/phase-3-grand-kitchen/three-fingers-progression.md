@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · [🇬🇧 English](../../en/phase-3-grand-kitchen/three-fingers-progression.md) · [🇷🇺 Русский](../../ru/phase-3-grand-kitchen/three-fingers-progression.md) · **🇮🇷 فارسی**</sub>
+
+---
+
 # پیشرفت «سه انگشتی»: سطح‌ها، ستاره‌ها، ابزار و آلبوم
 
 ![کلکسیون‌ها، لباس‌ها و ابزار آشپزخانه بزرگ](../.gitbook/assets/progression-collect.webp)
@@ -49,6 +53,13 @@
 
 ![کلکسیون پوسته‌های خاص Yumlis](../.gitbook/assets/skins-gallery.webp)
 
-{% hint style="info" %}
-**لباس‌های کلکسیونی در سطح فیگورهای هنری:** پوسته‌های چینی طلاکاری‌شده (*Kintsugi*)، ژله‌ای (*Strawberry Boba*) و درخشان (*Midnight Neon*) شکوه بصری خالص به آشپزخانه می‌دهند بدون اینکه تعادل بازی را به هم بزنند!
-{% endhint %}
+> [!NOTE]
+> **لباس‌های کلکسیونی در سطح فیگورهای هنری:** پوسته‌های چینی طلاکاری‌شده (*Kintsugi*)، ژله‌ای (*Strawberry Boba*) و درخشان (*Midnight Neon*) شکوه بصری خالص به آشپزخانه می‌دهند بدون اینکه تعادل بازی را به هم بزنند!
+
+---
+
+<div align="center">
+
+[← جشن خانه نو، چهار شخصیت و تیم ۱+۳](four-chefs-table-and-appetite.md) &nbsp;·&nbsp; [🏠 فهرست (FA)](../README.md) &nbsp;·&nbsp; [مراقبت بدون استرس، مالدیو، باریستا و واگن سرداب →](care-maldives-barista-and-cellar.md)
+
+</div>

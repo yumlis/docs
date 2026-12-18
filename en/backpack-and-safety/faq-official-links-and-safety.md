@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/backpack-and-safety/faq-official-links-and-safety.md) · [🇮🇷 فارسی](../../fa/backpack-and-safety/faq-official-links-and-safety.md)</sub>
+
+---
+
 # FAQ, Official Links & Anti-Scam Shield
 
 Quick answers to the most common questions from newcomers and seasoned **Yumlis** chefs, followed by our verified official links and safety rules.
@@ -101,16 +105,22 @@ Bookmark these verified addresses and never trust look-alike links:
 * ▶️ **YouTube:** [https://www.youtube.com/@yumlieq](https://www.youtube.com/@yumlieq) (`@yumlieq`)
 * 🐦 **X (Twitter):** [https://x.com/yumlieq](https://x.com/yumlieq) (`@yumlieq`)
 
-{% hint style="info" %}
-**One Unified Home on Telegram:** Yumlis has **no** separate country channels or third-party "support bots." Official announcements, Forest Chest drop sirens, invite keys, **`🇬🇧 English Chat`**, **`🇷🇺 Русский Чат`**, **`🇮🇷 گفتگوی فارسی`**, and **`🛟 Help & Ask Keeper`** all live together inside **[@yumlieq](https://t.me/yumlieq)**!
-{% endhint %}
+> [!NOTE]
+> **One Unified Home on Telegram:** Yumlis has **no** separate country channels or third-party "support bots." Official announcements, Forest Chest drop sirens, invite keys, **`🇬🇧 English Chat`**, **`🇷🇺 Русский Чат`**, **`🇮🇷 گفتگوی فارسی`**, and **`🛟 Help & Ask Keeper`** all live together inside **[@yumlieq](https://t.me/yumlieq)**!
 
 ---
 
 ## 🛡️ Three Golden Anti-Scam Rules
 
-{% hint style="danger" %}
-1. **Zero Peer-to-Peer Trades in DMs:** the Honey Shop, Unique 3D Spoons Shop, Nest Fair, Chef Fair, and Cafe Counter operate **exclusively inside `app.yumlis.com`**. Never send funds to strangers in DMs for "invite keys," "discounted chests," or "rare nests."
-2. **Beware Fake Tokens Before Day 46:** the official **`$YUM`** Solana token launches **strictly on Day 46**. Any token claiming to be `YUM` or `YUMLIS` on DEXs before our official Day 46 announcement in `📢 Announcements & Drop Siren` is **100% a scam**!
-3. **Keepers Never DM You First:** Yumlis admins and Keepers will never message you first asking for your wallet seed phrase, Telegram login codes, or "verification transfers."
-{% endhint %}
+> [!CAUTION]
+> 1. **Zero Peer-to-Peer Trades in DMs:** the Honey Shop, Unique 3D Spoons Shop, Nest Fair, Chef Fair, and Cafe Counter operate **exclusively inside `app.yumlis.com`**. Never send funds to strangers in DMs for "invite keys," "discounted chests," or "rare nests."
+> 2. **Beware Fake Tokens Before Day 46:** the official **`$YUM`** Solana token launches **strictly on Day 46**. Any token claiming to be `YUM` or `YUMLIS` on DEXs before our official Day 46 announcement in `📢 Announcements & Drop Siren` is **100% a scam**!
+> 3. **Keepers Never DM You First:** Yumlis admins and Keepers will never message you first asking for your wallet seed phrase, Telegram login codes, or "verification transfers."
+
+---
+
+<div align="center">
+
+[← Backpack, Diamond Top-Up, 72h Quarantine & Instant Payouts](backpack-topup-and-payouts.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md)
+
+</div>

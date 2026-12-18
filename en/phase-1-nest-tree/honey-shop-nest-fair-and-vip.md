@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/phase-1-nest-tree/honey-shop-nest-fair-and-vip.md) · [🇮🇷 فارسی](../../fa/phase-1-nest-tree/honey-shop-nest-fair-and-vip.md)</sub>
+
+---
+
 # The Honey Shop, 3D Spoons, Nest Fair & Gourmand-VIP
 
 Right from **Day 1 of Phase 1** (and continuing 24/7 forever), the **🏪 Market** tab hosts three active player storefronts — **🍯 Honey Shop**, **🥄 Unique 3D Spoons Shop**, and **🪺 Nest Fair** — while the main **🍽️ Kitchen** rail features the **3D Spoons Wardrobe** and **Gourmand Wheel & Passes**.
@@ -53,6 +57,13 @@ Available **once per account** with **zero auto-renewal traps**! For `99 💎` y
 3. **Chef Stickers Unlocked in the Culinary Album:** enables rare Chef sticker drops across Album pages `2–9`.
 4. **🎡 Daily 8-Sector Gourmand Wheel (`1 free spin every day`):** awards `🍪 Crumbs`, Album stickers, future chef treats, and streak shields.
 
-{% hint style="info" %}
-**Fair Upgrade Credit:** if you still have active *Gourmand-VIP* days left when you upgrade to the *Barista Apron (`799 💎`)* on Day 46+, your remaining days are credited fairly toward the upgrade!
-{% endhint %}
+> [!NOTE]
+> **Fair Upgrade Credit:** if you still have active *Gourmand-VIP* days left when you upgrade to the *Barista Apron (`799 💎`)* on Day 46+, your remaining days are credited fairly toward the upgrade!
+
+---
+
+<div align="center">
+
+[← The Nest Tree (20 Tiers), Forest Chests & Keeper Guarantee](world-nest-tree-and-chests.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Hatching Yumlis, 5 Honey Baskets & Genesis Egg #1 →](../phase-2-incubation/hatching-baskets-and-classes.md)
+
+</div>

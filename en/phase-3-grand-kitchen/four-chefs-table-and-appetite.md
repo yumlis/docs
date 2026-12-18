@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/phase-3-grand-kitchen/four-chefs-table-and-appetite.md) · [🇮🇷 فارسی](../../fa/phase-3-grand-kitchen/four-chefs-table-and-appetite.md)</sub>
+
+---
+
 # Housewarming Party, Four Chefs & The 1+3 Squad
 
 ![The Grand Kitchen of Yumlis and the Quartet of Chefs](../.gitbook/assets/grand-kitchen.webp)
@@ -41,9 +45,8 @@ Your Grand Kitchen table seats **4 Chefs** working together:
 1. **Seat #1 — Head Chef:** tastes your meal on camera, sets the favorite menu, and earns XP. Only the Head Chef spends Mood and builds vacation tan progress!
 2. **Seats #2, #3 & #4 — Three Sous-Chefs:** unlock **for free** as your chef reaches Evolutions **`Lv. 10`**, **`Lv. 20`**, and **`Lv. 30`** (or unlock early anytime for `5 / 10 / 20 🍯` — and come pre-unlocked in the *Royal 4-in-1 Basket*!). Every happy Sous-Chef (`Mood 70%+`) shares **`10%` to `20%`** of all their attributes with your Head Chef, scaling higher with your Head Chef's Mastery!
 
-{% hint style="success" %}
-**Full House Synergy (`+5%` to Everything!):** seat **all four distinct classes** (`Gulp-Drop` + `Belly-Bao` + `Bro-Coli` + `King-Chomp`) around your table together to ignite a golden team aura granting **`+5%` extra `🪙 Yum Coins` and `+5%` Tasty Crit (`×2 / ×5`) odds** on every plate!
-{% endhint %}
+> [!TIP]
+> **Full House Synergy (`+5%` to Everything!):** seat **all four distinct classes** (`Gulp-Drop` + `Belly-Bao` + `Bro-Coli` + `King-Chomp`) around your table together to ignite a golden team aura granting **`+5%` extra `🪙 Yum Coins` and `+5%` Tasty Crit (`×2 / ×5`) odds** on every plate!
 
 ---
 
@@ -53,3 +56,11 @@ Cooking golden **`🪙 Yum Coins`** draws from your daily **Appetite Reserve** (
 
 * **Your Whole Collection Powers You:** even chefs resting in your Pantry (your **top 30 strongest chefs** automatically count!) expand your daily Appetite cap — higher Rarity and Stars build a bigger battery!
 * **6-Hour Refills with Zero Alarm-Clock Stress:** four times a day (`00:00`, `06:00`, `12:00`, and `18:00 UTC`), `25%` of your daily Appetite refills automatically. And thanks to the **Cozy `125%` Thermos**, an extra quarter-charge is safely kept warm so sleeping in on Sunday never wastes a drop!
+
+---
+
+<div align="center">
+
+[← Rent-a-Nest, Housewarming Baskets & Chef Fair](../phase-2-incubation/rent-a-nest-starter-baskets-and-fair.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [3-Finger Mastery: Levels, Stars, Tools & Album →](three-fingers-progression.md)
+
+</div>

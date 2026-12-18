@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/phase-2-incubation/rent-a-nest-starter-baskets-and-fair.md) · [🇮🇷 فارسی](../../fa/phase-2-incubation/rent-a-nest-starter-baskets-and-fair.md)</sub>
+
+---
+
 # Rent-a-Nest, Housewarming Baskets & Chef Fair
 
 Joining **Yumlis** on Day 46 (or after early pioneers snapped up all Forest Chests) without owning a Nest on the Tree?
@@ -26,10 +30,9 @@ Want to start cooking in the very first second of Day 46 without shopping for Ne
 | **🍱 Chef Trio Basket** | **`4,999 💎`** | **`3` Homebody Chefs**: guaranteed `Gulp-Drop` + `Belly-Bao` + `Bro-Coli` | Ready for every drink, comfort lunch, and protein dinner + doubled daily Appetite (`4.0 E/day`)! |
 | **👑 Royal Full Kitchen 4-in-1** | **`15,900 💎`** | All **`4` classes** of Homebody Chefs, including rare monarch **`King-Chomp`**! | **Unlocks all `3` Sous-Chef table seats immediately for free** + activates the **`+5%` Full House aura** from minute one! |
 
-{% hint style="info" %}
-**What is a "🏠 Homebody Chef"?**
-Chefs from Housewarming Baskets cook golden **`🪙 Yum Coins`**, charge your daily Appetite Thermos, level up, and qualify your **Friend Gifts** mailbox identically to every other chef! They simply love home life: they permanently stay in your Kitchen and never leave for the Chef Fair or merge into other chefs' Stars.
-{% endhint %}
+> [!NOTE]
+> **What is a "🏠 Homebody Chef"?**
+> Chefs from Housewarming Baskets cook golden **`🪙 Yum Coins`**, charge your daily Appetite Thermos, level up, and qualify your **Friend Gifts** mailbox identically to every other chef! They simply love home life: they permanently stay in your Kitchen and never leave for the Chef Fair or merge into other chefs' Stars.
 
 ---
 
@@ -40,3 +43,11 @@ On the **Chef Fair**, players buy and sell Nest-hatched Yumlis of every rarity �
 * **Minimum shelf price:** **`400 💎`** (`5%` fair fee, with `95%` credited instantly to the seller's Backpack).
 * **Well-Rested Chef Rule:** a chef can be listed on the fair once fresh and happy — **Mood at `80%` or higher** (a quick sponge bath does the trick!) and `0` accumulated vacation fatigue.
 * **⏳ "😴 Unpacking Bags (`24h`)" After Purchase:** when a chef moves in from another player's kitchen, they spend their first **24 hours** unpacking. You can **dress them up, level them up, and awaken Stars immediately**, and they begin cooking `🪙 Yum Coins` at your dining table tomorrow (chefs you hatch yourself or welcome via Housewarming Baskets cook from the very first second!).
+
+---
+
+<div align="center">
+
+[← Hatching Yumlis, 5 Honey Baskets & Genesis Egg #1](hatching-baskets-and-classes.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Housewarming Party, Four Chefs & The 1+3 Squad →](../phase-3-grand-kitchen/four-chefs-table-and-appetite.md)
+
+</div>

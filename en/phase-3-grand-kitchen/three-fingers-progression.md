@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/phase-3-grand-kitchen/three-fingers-progression.md) · [🇮🇷 فارسی](../../fa/phase-3-grand-kitchen/three-fingers-progression.md)</sub>
+
+---
+
 # 3-Finger Mastery: Levels, Stars, Tools & Album
 
 ![Grand Kitchen collections, outfits, and tools](../.gitbook/assets/progression-collect.webp)
@@ -49,6 +53,13 @@ Every **90 days**, a fresh 9-chapter illustrated Album arrives (*Cozy Breakfasts
 
 ![Designer-toy collectible skins in Yumlis](../.gitbook/assets/skins-gallery.webp)
 
-{% hint style="info" %}
-**Pop-Art Collectible Wardrobe:** collect rare porcelain (*Golden Kintsugi*), translucent jelly (*Strawberry Boba*), and glowing (*Midnight Neon*) looks. Cosmetics deliver pure visual prestige while keeping gameplay 100% fair!
-{% endhint %}
+> [!NOTE]
+> **Pop-Art Collectible Wardrobe:** collect rare porcelain (*Golden Kintsugi*), translucent jelly (*Strawberry Boba*), and glowing (*Midnight Neon*) looks. Cosmetics deliver pure visual prestige while keeping gameplay 100% fair!
+
+---
+
+<div align="center">
+
+[← Housewarming Party, Four Chefs & The 1+3 Squad](four-chefs-table-and-appetite.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Stress-Free Care, Maldives, Barista & Cellar Wagon →](care-maldives-barista-and-cellar.md)
+
+</div>

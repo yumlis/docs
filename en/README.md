@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../ru/README.md) · [🇮🇷 فارسی](../fa/README.md)</sub>
+
+---
+
 # 🥟 Welcome to the Yumlis Kitchen!
 
 ![The Yumlis Quartet: Belly-Bao, Gulp-Drop, Bro-Coli & King-Chomp](.gitbook/assets/hero-quartet.webp)
@@ -6,9 +10,8 @@
 
 Point your camera at your morning iced latte, homemade pasta, or 2 AM burger — in **2 seconds**, your pocket Kitchen Guardian recognizes the meal, fires back a fresh line from **20,000 handcrafted quips**, hides the calories under a golden **`??? kcal`** scratch mystery for your friends, and turns every snack into a warm collectible adventure.
 
-{% hint style="success" %}
-**The Yumlis Golden Rule — 100% Zero Food Guilt:** we never lecture you about desserts, midnight snacks, or cheat days. There are no red "over-budget" alarms and no restrictive "don't eat after 6 PM" challenges — only witty humor, collectible magic, and cozy treasures!
-{% endhint %}
+> [!TIP]
+> **The Yumlis Golden Rule — 100% Zero Food Guilt:** we never lecture you about desserts, midnight snacks, or cheat days. There are no red "over-budget" alarms and no restrictive "don't eat after 6 PM" challenges — only witty humor, collectible magic, and cozy treasures!
 
 ---
 
@@ -44,3 +47,11 @@ Play completely free for daily laughs, dive deep into collection mastery, or com
 1. Follow **[First 5 Minutes, Invite Keys & Pioneer Diary](getting-started/first-5-minutes.md)** to claim your free **`+100 🍪 Crumbs`** and starter hat.
 2. Meet the **[Four Kitchen Treasures](getting-started/four-treasures.md)** to see how every resource fits together.
 3. Master **[The Nest Tree & Forest Chests](phase-1-nest-tree/world-nest-tree-and-chests.md)** before the Keeper rings the next 15-minute bell!
+
+---
+
+<div align="center">
+
+[First 5 Minutes, Invite Keys & Pioneer Diary →](getting-started/first-5-minutes.md)
+
+</div>

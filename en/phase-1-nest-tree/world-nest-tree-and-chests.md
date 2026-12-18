@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/phase-1-nest-tree/world-nest-tree-and-chests.md) · [🇮🇷 فارسی](../../fa/phase-1-nest-tree/world-nest-tree-and-chests.md)</sub>
+
+---
+
 # The Nest Tree (20 Tiers), Forest Chests & Keeper Guarantee
 
 ![The World Nest Tree and drops of Golden Nectar](../.gitbook/assets/nest-tree.webp)
@@ -15,11 +19,10 @@ Every Nest unveiled from a chest under the provably fair **🔮 Mystery Seal** r
 1. **Tree Tier (`Tier 1 – 20`):** Golden Nectar on the Tree **flows top-to-bottom**! Whenever a new neighbor settles on a branch in your canopy **above your living Nest** (up to **19 tiers higher!**), **`1` drop of `🍯 Golden Nectar`** trickles downward into your basket. Your Tier also boosts the rarity of your Nest's very first **Genesis Egg #1** on Day 46!
 2. **Egg Capacity (`1 to 8 egg slots`):** determines how many Yumli eggs you can incubate at once starting Day 46 — or host for neighbors via **Rent-a-Nest** for `+1.8 🍯` thank-you honey per egg!
 
-{% hint style="success" %}
-**Why Every Single Branch Holds Real Value — From Foundation to Tier 20!**
-* Rare Tree Foundation and sturdy mid-trunk branches (`Tiers 1–16`) catch abundant `🍯 Golden Nectar` flowing down from the lush canopy above, carry blessed Genesis Eggs, and enjoy **first-in-line priority** when guests rent idle slots on Day 46!
-* Meanwhile, a `1,000 💎` Basic Chest landing in the Upper Canopy (`Tiers 17–20`) can roll a **6-, 7-, or Legendary 8-slot Grand Incubator** (`1 in 1,000` odds for `8` slots!) — prized across the Nest Fair by serious breeders.
-{% endhint %}
+> [!TIP]
+> **Why Every Single Branch Holds Real Value — From Foundation to Tier 20!**
+> * Rare Tree Foundation and sturdy mid-trunk branches (`Tiers 1–16`) catch abundant `🍯 Golden Nectar` flowing down from the lush canopy above, carry blessed Genesis Eggs, and enjoy **first-in-line priority** when guests rent idle slots on Day 46!
+> * Meanwhile, a `1,000 💎` Basic Chest landing in the Upper Canopy (`Tiers 17–20`) can roll a **6-, 7-, or Legendary 8-slot Grand Incubator** (`1 in 1,000` odds for `8` slots!) — prized across the Nest Fair by serious breeders.
 
 ---
 
@@ -74,3 +77,11 @@ Rolled a single-slot upper-foliage twig and want another shot? During Phase 1, Y
 
 * **Path A — Return an Untouched Nest for `up to 760 💎`:** as long as your new Nest remains **completely untouched** (you haven't collected any `🍯 Nectar` from it, haven't listed it on the Nest Fair, and haven't placed an egg inside), hold **🕊️ Return to the Keeper** during Phase 1 to return the spot to nature and **instantly receive `up to 760 💎` back** *(disabled on gifted partner/creator promo nests)*.
 * **Path B — Awaken Your Nest Forever:** the moment you collect your first drop of `🍯 Nectar`, list the Nest on the Fair, or lay your first egg (and once Phase 2 opens), the Keeper return option retires permanently — and your living Nest gathers honey from branches above, hatches chefs, earns Rent-a-Nest rewards, and trades freely on the **Nest Fair** starting from `800 💎`.
+
+---
+
+<div align="center">
+
+[← Four Kitchen Treasures (🍪 · 🍯 · 💎 · 🪙)](../getting-started/four-treasures.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [The Honey Shop, 3D Spoons, Nest Fair & Gourmand-VIP →](honey-shop-nest-fair-and-vip.md)
+
+</div>

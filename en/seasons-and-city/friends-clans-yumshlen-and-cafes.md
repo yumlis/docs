@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/seasons-and-city/friends-clans-yumshlen-and-cafes.md) · [🇮🇷 فارسی](../../fa/seasons-and-city/friends-clans-yumshlen-and-cafes.md)</sub>
+
+---
+
 # Buddy Table, Restaurants, Yumshlen Hat & Favorite Cafes
 
 ![Friends' Restaurant Clans and real-world Favorite Cafes](../.gitbook/assets/city-cafes-clans.webp)
@@ -43,3 +47,11 @@ Every two weeks, a 72-hour culinary festival rewards the **Top 50 Chefs** from a
 * **✨ Numbered Seasonal Relics (`#1 .. #250`):** the first `250` masters each season who finish Album Page 9 and forge a `T5` tool mint a numbered collector heirloom (`#1` through `#250`) tradable on the Relic shelf (`from 1,500 💎`).
 * **🤝 Chef Visiting a Friend:** have spare chefs resting in your Pantry? Lend a chef to a friend completely free and risk-free — they feed the chef with their camera, coins split automatically by fair agreement, and ownership stays 100% yours!
 * **📍 Real-World "Favorite Cafes" Map (`5%` Lifetime Guide Bonus!):** tens of thousands of real coffee shops and restaurants are pre-mapped inside Yumlis. Onboard your favorite local spot with your Guide Code — the cafe gets ready-to-print QR table tents to delight guests, and you earn a **`5%` lifetime bonus in `💎 Diamonds`** on every visit package that venue activates!
+
+---
+
+<div align="center">
+
+[← Stress-Free Care, Maldives, Barista & Cellar Wagon](../phase-3-grand-kitchen/care-maldives-barista-and-cellar.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Friend Gifts (21% / 10%) & Closed Mailbox →](../backpack-and-safety/friend-gifts-and-ambassadors.md)
+
+</div>

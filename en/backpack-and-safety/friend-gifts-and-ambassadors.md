@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/backpack-and-safety/friend-gifts-and-ambassadors.md) · [🇮🇷 فارسی](../../fa/backpack-and-safety/friend-gifts-and-ambassadors.md)</sub>
+
+---
+
 # Friend Gifts (21% / 10%) & Closed Mailbox
 
 Exploring **Yumlis** with friends makes every meal warmer — and generously rewards hosts who grow the community! Whenever friends you invite build out their Nests and Kitchens, the forest postman delivers **`💎 Diamonds`** straight to your Backpack, ready to spend in-game or withdraw instantly to your Solana wallet.
@@ -28,9 +32,8 @@ During Phase 1, your mailbox opens with any living Nest. Starting **Day 46**, **
 | **Line 2 (`5% / 2%`)** | At least **`7` active friends** in Line 1 holding **`15+` total living Nests and/or Yumlis** |
 | **Line 3 (`1% / 1%`)** | At least **`49` active friends** across Lines 1 + 2 holding **`149+` total living Nests and/or Yumlis** |
 
-{% hint style="info" %}
-**Fair Live Tracking:** if you sell or return your sole Nest and temporarily hold `0` Nests and `0` Yumlis, your mailbox rests until you welcome at least one Nest or Chef back home.
-{% endhint %}
+> [!NOTE]
+> **Fair Live Tracking:** if you sell or return your sole Nest and temporarily hold `0` Nests and `0` Yumlis, your mailbox rests until you welcome at least one Nest or Chef back home.
 
 ---
 
@@ -41,6 +44,13 @@ Playing 100% free (`0` living Nests and `0` active Yumlis) while sharing `??? kc
 * It transparently shows how many `💎 Diamonds` your friends **would have already gifted you** had your mailbox been open.
 * Past missed letters don't unlock retroactively — which makes welcoming your very first Nest (or any Yumli from Day 46) the easiest way to open your mailbox for **every future Friend Gift**!
 
-{% hint style="success" %}
-**Delivery Speed:** when your friend tops up via direct crypto on the web, your `💎` gift arrives in **`0 seconds`**. When a friend purchases right after a Telegram Stars (or regional QR) top-up, your gift arrives automatically right after the **`72-hour`** payment safety check completes.
-{% endhint %}
+> [!TIP]
+> **Delivery Speed:** when your friend tops up via direct crypto on the web, your `💎` gift arrives in **`0 seconds`**. When a friend purchases right after a Telegram Stars (or regional QR) top-up, your gift arrives automatically right after the **`72-hour`** payment safety check completes.
+
+---
+
+<div align="center">
+
+[← Buddy Table, Restaurants, Yumshlen Hat & Favorite Cafes](../seasons-and-city/friends-clans-yumshlen-and-cafes.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Backpack, Diamond Top-Up, 72h Quarantine & Instant Payouts →](backpack-topup-and-payouts.md)
+
+</div>

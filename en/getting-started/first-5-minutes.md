@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/getting-started/first-5-minutes.md) · [🇮🇷 فارسی](../../fa/getting-started/first-5-minutes.md)</sub>
+
+---
+
 # First 5 Minutes, Invite Keys & Pioneer Diary
 
 Stepping into **Yumlis** takes seconds on any smartphone — the entire 3D kitchen runs smoothly in your browser and connects seamlessly with Telegram.
@@ -6,36 +10,26 @@ Stepping into **Yumlis** takes seconds on any smartphone — the entire 3D kitch
 
 ## 🚪 Step-by-Step: Entry & Starter Gifts
 
-{% stepper %}
-{% step %}
 ### Open the Kitchen in Browser or via Telegram
 
 Visit **[app.yumlis.com](https://app.yumlis.com)** in `Safari` (iOS) or `Chrome` (Android), or tap **Start** in the official **[@yumlis_bot](https://t.me/yumlis_bot)** for 1-tap login and Telegram Mini App access.
-{% endstep %}
 
-{% step %}
 ### Enter an Invite Key (Before Day 46)
 
 During Pre-Launch and the first **45 days of Phase 1**, entry is invite-gated so the Tree and markets grow organically without bots:
 * **Golden Friend Keys (`3 + 3`):** once you bind your account (`Telegram` or `Email` in Settings) and snap your first meal on camera, **`3` personal Golden Keys** unlock automatically. You can also claim **`+3` Super-Keys and `+50 🍪 Crumbs`** once in the *Friends* tab by completing the quick social combo (hard cap of `6` direct keys per player).
 * **🎬 Weekly `20,000 💎` Video Quest & Creator Flash Windows:** post a short video (`TikTok`, `Reels`, or `YouTube Shorts`) with `#yumlis` and your personal tag from the *Friends* tab — your first video grants **`+3 days` of Gourmand-VIP plus a `2-hour` open pass link** for all your viewers, while new videos (up to `1/day`) enter the weekly **`20,000 💎`** prize draw! Partnered creator livestreams also open **`3–6 hour`** named flash windows (and arriving after a window closes still reserves your spot in the waiting queue).
 * **Need a key?** Drop into the **`🔑 Invite Keys & Squads`** topic inside our official hub **[@yumlieq](https://t.me/yumlieq)** where players share spare invites daily.
-{% endstep %}
 
-{% step %}
 ### Snap Your First Meal & Add to Home Screen
 
 Treat your **👻 Appetite Spirit** to a meal or drink on camera, then tap **Add to Home Screen** and enable friendly mealtime reminders. The Keeper instantly gifts you:
 * **`+100 🍪 Crumbs`** for your first Wardrobe chests and outfits;
 * **`+1 🥐 Golden Croissant`** streak shield and a signature starter hat!
-{% endstep %}
 
-{% step %}
 ### Grab the Official Stickerpack (`+25 🍪`) from @yumlis_bot
 
 Open **[@yumlis_bot](https://t.me/yumlis_bot)** (or the sticker card in *Friends*) to claim the official **16-sticker Telegram pack** plus a one-time **`+25 🍪 Crumbs`** gift, and turn on notifications so you never miss the **15-minute siren** before Forest Chest waves open.
-{% endstep %}
-{% endstepper %}
 
 ---
 
@@ -49,9 +43,8 @@ Everything in Yumlis sits comfortably within thumb reach across **5 bottom tabs*
 4. **🌳 Tree** — the 20-tier **World Nest Tree**, your Nests, `🍯 Nectar` harvesting, **Forest Chests**, and (from Day 46) the Egg Incubator.
 5. **🎒 Backpack** — unified summary of all **4 treasures**, `💎 Diamond` top-ups, instant payouts, sortable **History Scroll**, and paginated RPG Inventory grid.
 
-{% hint style="info" %}
-**Pick your vibe in Settings:** switch anytime between warm bakery daylight **☀️ Morning Cafe** and neon ramen-bar ambiance **🌙 Night Lounge** (or sync automatically with your phone!).
-{% endhint %}
+> [!NOTE]
+> **Pick your vibe in Settings:** switch anytime between warm bakery daylight **☀️ Morning Cafe** and neon ramen-bar ambiance **🌙 Night Lounge** (or sync automatically with your phone!).
 
 ---
 
@@ -64,6 +57,13 @@ From **Day 1 through Day 45**, while the World Nest Tree is planted and the Gran
 * **Starter T1 Kitchen Tool Box** waiting for you at Grand Kitchen launch.
 * **Ultimate Trophy — the *Tree Founder* Kitchen Skin:** an exclusive badge of honor for Phase 1 pioneers.
 
-{% hint style="warning" %}
-**Vaulted Forever at Midnight on Day 46:** the moment the Grand Kitchen opens, the *Pioneer Diary* closes permanently. No future player will ever be able to unlock the *Tree Founder* kitchen skin again!
-{% endhint %}
+> [!WARNING]
+> **Vaulted Forever at Midnight on Day 46:** the moment the Grand Kitchen opens, the *Pioneer Diary* closes permanently. No future player will ever be able to unlock the *Tree Founder* kitchen skin again!
+
+---
+
+<div align="center">
+
+[← Welcome to the Yumlis Kitchen!](../README.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [2-Second AI Camera, Spicy Roasts & ??? kcal Mystery →](camera-roasts-and-stories.md)
+
+</div>

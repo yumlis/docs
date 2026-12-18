@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/backpack-and-safety/backpack-topup-and-payouts.md) · [🇮🇷 فارسی](../../fa/backpack-and-safety/backpack-topup-and-payouts.md)</sub>
+
+---
+
 # Backpack, Diamond Top-Up, 72h Quarantine & Instant Payouts
 
 The **🎒 Backpack** tab (fifth icon on your bottom bar) brings together all 4 resources, a sortable **`+/-` History Scroll**, and a fast paginated RPG Inventory grid for your chefs, outfits, and relics.
@@ -8,8 +12,8 @@ The **🎒 Backpack** tab (fifth icon on your bottom bar) brings together all 4 
 
 Tap **`+`** next to your `💎 Diamonds` balance inside Backpack. Available top-up rails automatically match where you opened the game:
 
-{% tabs %}
-{% tab title="🌐 Web Browser / PWA (app.yumlis.com)" %}
+#### 🔸 🌐 Web Browser / PWA (app.yumlis.com)
+
 Top up any custom amount smoothly (`reference: 100 💎 = 1 USD`):
 
 1. **⚡ Direct Crypto (`0-second` quarantine — instant full access!):**
@@ -18,9 +22,9 @@ Top up any custom amount smoothly (`reference: 100 💎 = 1 USD`):
    * **Any of 74 popular coins** (built-in instant swap).
 2. **🌍 Regional Bank QR Rails:**
    * When browsing in Russian (`RU` locale), instant **SBP QR** is available with an emailed bank receipt (subject to the standard `72-hour` safety quarantine below).
-{% endtab %}
 
-{% tab title="⭐ Telegram Mini App (Telegram Stars)" %}
+#### 🔸 ⭐ Telegram Mini App (Telegram Stars)
+
 Inside the Telegram Mini App, `💎 Diamonds` are purchased natively in 1 tap using **Telegram Stars (`⭐`)** across 6 volume-discounted bundles:
 
 | `💎 Diamond` Bundle | Price in Telegram Stars |
@@ -31,8 +35,6 @@ Inside the Telegram Mini App, `💎 Diamonds` are purchased natively in 1 tap us
 | **`8,000 💎`** | **`6,720 ⭐`** |
 | **`30,000 💎`** | **`24,750 ⭐`** |
 | **`80,000 💎`** | **`64,800 ⭐`** |
-{% endtab %}
-{% endtabs %}
 
 ---
 
@@ -58,10 +60,17 @@ Starting with the launch of Phase 1, tap the withdraw button inside your `💎 D
 * **Gateway Service Fee:** just **`2%`**.
 * **Payout Asset:** clean **`USDC` on Solana**, sent straight to your bound wallet.
 
-{% hint style="danger" %}
-**⚠️ READ BEFORE BINDING: Your Solana Wallet Binds ONCE AND FOREVER!**
+> [!CAUTION]
+> **⚠️ READ BEFORE BINDING: Your Solana Wallet Binds ONCE AND FOREVER!**
+>
+> Inside **⚙️ Settings → Wallet (Solana)**, your personal Solana address binds to your account **permanently and can NEVER be unlinked or replaced**!
+> * **Why we enforce this:** it makes your account hacker-proof. Even if someone steals your phone or email, an attacker can **never** swap your payout wallet or drain your `💎` or `🪙 Yum Coins` to another address!
+> * **Which wallet to bind:** bind **ONLY a personal non-custodial Solana wallet** (such as **Phantom** or **Solflare**) whose 12/24-word recovery phrase you have safely backed up offline. **Never bind a centralized exchange deposit address!**
 
-Inside **⚙️ Settings → Wallet (Solana)**, your personal Solana address binds to your account **permanently and can NEVER be unlinked or replaced**!
-* **Why we enforce this:** it makes your account hacker-proof. Even if someone steals your phone or email, an attacker can **never** swap your payout wallet or drain your `💎` or `🪙 Yum Coins` to another address!
-* **Which wallet to bind:** bind **ONLY a personal non-custodial Solana wallet** (such as **Phantom** or **Solflare**) whose 12/24-word recovery phrase you have safely backed up offline. **Never bind a centralized exchange deposit address!**
-{% endhint %}
+---
+
+<div align="center">
+
+[← Friend Gifts (21% / 10%) & Closed Mailbox](friend-gifts-and-ambassadors.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [FAQ, Official Links & Anti-Scam Shield →](faq-official-links-and-safety.md)
+
+</div>

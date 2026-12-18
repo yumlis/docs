@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/getting-started/four-treasures.md) · [🇮🇷 فارسی](../../fa/getting-started/four-treasures.md)</sub>
+
+---
+
 # Four Kitchen Treasures (🍪 · 🍯 · 💎 · 🪙)
 
 Walk through any shop or fair in **Yumlis** and you will never see confusing banking jargon or fiat currency symbols cluttering game items. Everything revolves around **four clear fairytale treasures**, neatly organized inside your **🎒 Backpack**.
@@ -30,6 +34,13 @@ Starting on **Day 46**, even while you are still playing completely free with th
 
 After three tasty bites, the jar is full and waits for your first real Chef. The moment you hatch a Yumli, grab a **Housewarming Basket**, or welcome a chef from the **Chef Fair**, your **✨ Housewarming Party** pops the lid open and pours every saved coin straight into your Kitchen balance!
 
-{% hint style="info" %}
-**Fixed Forever at 1,000,000,000 Coins:** when **`🪙 Yum Coins` (`$YUM`)** launch on Solana on Day 46, total supply is permanently capped at **`1,000,000,000`** (minting authority is permanently revoked). Half of all coins (`50%`) fill the **Grand Chef's Cellar** for player rewards, while `96%` of coins spent upgrading chefs recycle back into the Cellar (and the remaining `4%` burn permanently in the hourly oven fire!).
-{% endhint %}
+> [!NOTE]
+> **Fixed Forever at 1,000,000,000 Coins:** when **`🪙 Yum Coins` (`$YUM`)** launch on Solana on Day 46, total supply is permanently capped at **`1,000,000,000`** (minting authority is permanently revoked). Half of all coins (`50%`) fill the **Grand Chef's Cellar** for player rewards, while `96%` of coins spent upgrading chefs recycle back into the Cellar (and the remaining `4%` burn permanently in the hourly oven fire!).
+
+---
+
+<div align="center">
+
+[← 2-Second AI Camera, Spicy Roasts & ??? kcal Mystery](camera-roasts-and-stories.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [The Nest Tree (20 Tiers), Forest Chests & Keeper Guarantee →](../phase-1-nest-tree/world-nest-tree-and-chests.md)
+
+</div>

@@ -1,3 +1,7 @@
+<sub>🌐 [All Languages](../../README.md) · **🇬🇧 English** · [🇷🇺 Русский](../../ru/getting-started/camera-roasts-and-stories.md) · [🇮🇷 فارسی](../../fa/getting-started/camera-roasts-and-stories.md)</sub>
+
+---
+
 # 2-Second AI Camera, Spicy Roasts & ??? kcal Mystery
 
 ![Yumlis Camera and instant 3D food reaction](../.gitbook/assets/appetite-camera.webp)
@@ -32,23 +36,20 @@ You always automatically receive the **highest** quota among your active items a
 
 Powered by **20,000 handcrafted punchlines** with a smart memory ring that avoids repeats for months, Yumlis lets you choose your pet's personality right on the verdict card (or in Settings):
 
-{% tabs %}
-{% tab title="😇 Kind Chef (Default)" %}
+#### 🔸 😇 Kind Chef (Default)
+
 Warm, cozy, Pixar-style encouragement. Your guardian celebrates golden pancakes, cheers on your afternoon tea, and welcomes you home after a long day.
 
 > *"Golden toast and creamy avocado — looks like a sunny Bali postcard! Belly-Bao already brought the big fork!"*
-{% endtab %}
 
-{% tab title="🌶️ Spicy Roast (Brakes Off)" %}
+#### 🔸 🌶️ Spicy Roast (Brakes Off)
+
 Flip the switch and your cute pocket chef turns into a ruthless Friday-night restaurant critic! It will roast overpriced micro-portions, call out your third iced syrup latte of the day, or narrate your 1:40 AM fridge raid.
 
 > *"Half a slice of bread and three avocado molecules priced like an airline ticket? Your cafe chef is selling artisanal air with sesame seeds. Hiding this under `??? kcal` — let's see if your friends guess!"*
-{% endtab %}
-{% endtabs %}
 
-{% hint style="success" %}
-**100% `ED-Safe` Promise in Both Modes:** even with brakes completely off, Yumlis characters **never** joke about body weight, appearance, or dieting. Every punchline pokes fun at restaurant pretentiousness, funny plating, or relatable foodie moments. Snap burgers, ramen, and birthday cake with a smile!
-{% endhint %}
+> [!TIP]
+> **100% `ED-Safe` Promise in Both Modes:** even with brakes completely off, Yumlis characters **never** joke about body weight, appearance, or dieting. Every punchline pokes fun at restaurant pretentiousness, funny plating, or relatable foodie moments. Snap burgers, ramen, and birthday cake with a smile!
 
 ---
 
@@ -66,3 +67,11 @@ Customize your postcard right before sharing:
    * Friends tap your Story link and **slide a calorie guesser right in their browser in 3 seconds — zero sign-up required!**
    * Scratching the bar reveals the true score and joke, awards your friend **`+50 🍪 Crumbs`** + a starter Album sticker, and permanently links them to your friend squad!
    * You instantly unlock **`+2` extra scans today** plus **`+1%` Daily Luck** per friend who plays (up to **`+10%` Luck**)!
+
+---
+
+<div align="center">
+
+[← First 5 Minutes, Invite Keys & Pioneer Diary](first-5-minutes.md) &nbsp;·&nbsp; [🏠 Home (EN)](../README.md) &nbsp;·&nbsp; [Four Kitchen Treasures (🍪 · 🍯 · 💎 · 🪙) →](four-treasures.md)
+
+</div>
