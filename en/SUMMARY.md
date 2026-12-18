@@ -11,7 +11,7 @@
 ## Phase 1: The World Nest Tree & Honey Shop
 
 * [The Nest Tree (20 Tiers), Forest Chests & Keeper Guarantee](phase-1-nest-tree/world-nest-tree-and-chests.md)
-* [The Honey Shop, Nest Fair & Gourmand-VIP](phase-1-nest-tree/honey-shop-nest-fair-and-vip.md)
+* [The Honey Shop, 3D Spoons, Nest Fair & Gourmand-VIP](phase-1-nest-tree/honey-shop-nest-fair-and-vip.md)
 
 ## Phase 2: Incubator & Birth of Chefs
 

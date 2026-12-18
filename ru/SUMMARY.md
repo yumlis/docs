@@ -11,7 +11,7 @@
 ## Фаза 1: Волшебное Древо и Медовая Лавка
 
 * [Древо Гнёзд (20 ярусов), Лесные Ларцы и Хранитель](phase-1-nest-tree/world-nest-tree-and-chests.md)
-* [Медовая Лавка, Ярмарка Гнёзд и Пропуск Гурмана](phase-1-nest-tree/honey-shop-nest-fair-and-vip.md)
+* [Медовая Лавка, 3D-Ложки, Ярмарка Гнёзд и Пропуск Гурмана](phase-1-nest-tree/honey-shop-nest-fair-and-vip.md)
 
 ## Фаза 2: Инкубатор и Рождение Поваров
 

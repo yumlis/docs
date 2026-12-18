@@ -17,8 +17,8 @@ Visit **[app.yumlis.com](https://app.yumlis.com)** in `Safari` (iOS) or `Chrome`
 ### Enter an Invite Key (Before Day 46)
 
 During Pre-Launch and the first **45 days of Phase 1**, entry is invite-gated so the Tree and markets grow organically without bots:
-* **Friend Keys (`3 + 3`):** every pioneer inside receives **`3` personal keys** for close friends and can unlock **`+3` bonus keys** once in the *Friends* tab by completing a quick social combo (hard cap of `6` direct keys per player).
-* **Creator Flash Keys (`3–6 hours`):** during creator livestreams and video drops, a named creator key opens unlimited spots strictly for **`3–6 hours`**. Even if you arrive after the window closes, their link still reserves your spot in the waiting queue for the next wave!
+* **Golden Friend Keys (`3 + 3`):** once you bind your account (`Telegram` or `Email` in Settings) and snap your first meal on camera, **`3` personal Golden Keys** unlock automatically. You can also claim **`+3` Super-Keys and `+50 🍪 Crumbs`** once in the *Friends* tab by completing the quick social combo (hard cap of `6` direct keys per player).
+* **🎬 Weekly `20,000 💎` Video Quest & Creator Flash Windows:** post a short video (`TikTok`, `Reels`, or `YouTube Shorts`) with `#yumlis` and your personal tag from the *Friends* tab — your first video grants **`+3 days` of Gourmand-VIP plus a `2-hour` open pass link** for all your viewers, while new videos (up to `1/day`) enter the weekly **`20,000 💎`** prize draw! Partnered creator livestreams also open **`3–6 hour`** named flash windows (and arriving after a window closes still reserves your spot in the waiting queue).
 * **Need a key?** Drop into the **`🔑 Invite Keys & Squads`** topic inside our official hub **[@yumlieq](https://t.me/yumlieq)** where players share spare invites daily.
 {% endstep %}
 
@@ -26,14 +26,14 @@ During Pre-Launch and the first **45 days of Phase 1**, entry is invite-gated so
 ### Snap Your First Meal & Add to Home Screen
 
 Treat your **👻 Appetite Spirit** to a meal or drink on camera, then tap **Add to Home Screen** and enable friendly mealtime reminders. The Keeper instantly gifts you:
-* **`+100 🍪 Crumbs`** for your first cosmetics;
-* a signature Golden Croissant hat & streak shield!
+* **`+100 🍪 Crumbs`** for your first Wardrobe chests and outfits;
+* **`+1 🥐 Golden Croissant`** streak shield and a signature starter hat!
 {% endstep %}
 
 {% step %}
-### Grab the Official Stickerpack from @yumlis_bot
+### Grab the Official Stickerpack (`+25 🍪`) from @yumlis_bot
 
-Open **[@yumlis_bot](https://t.me/yumlis_bot)** to claim the official **16-sticker Telegram pack** (plus bonus `🍪 Crumbs`) and turn on notifications so you never miss the **15-minute siren** before Forest Chest waves open.
+Open **[@yumlis_bot](https://t.me/yumlis_bot)** (or the sticker card in *Friends*) to claim the official **16-sticker Telegram pack** plus a one-time **`+25 🍪 Crumbs`** gift, and turn on notifications so you never miss the **15-minute siren** before Forest Chest waves open.
 {% endstep %}
 {% endstepper %}
 
@@ -43,9 +43,9 @@ Open **[@yumlis_bot](https://t.me/yumlis_bot)** to claim the official **16-stick
 
 Everything in Yumlis sits comfortably within thumb reach across **5 bottom tabs** that stay consistent through every phase:
 
-1. **👥 Friends** — your invite keys, Buddy Table (`2–5` friends), **Friend Gifts** mailbox, and the *📫 Closed Mailbox* tracker.
-2. **🏪 Market** — cozy player counters: **Honey Shop**, **Nest Fair**, and (from Day 46) **Housewarming Baskets**, **Chef Fair**, and **Cafe Counter**.
-3. **🍽️ Kitchen** *(center stage)* — your live 3D Appetite Spirit or Chef Squad, **Camera** button, Wardrobe, Fridge, Culinary Album, **🎖️ Yumshlen Hat**, and seasonal **🎉 Events**.
+1. **👥 Friends** — your Golden Keys (`3 + 3`), weekly `20,000 💎` Video Contest, Buddy Table (`2–5` friends), **Friend Gifts** mailbox, and the *📫 Closed Mailbox* tracker.
+2. **🏪 Market** — cozy player counters: **Honey Shop**, **🥄 Unique 3D Spoons Shop**, **Nest Fair**, and (from Day 46) **Housewarming Baskets**, **Chef Fair**, and **Seasonal Relics**.
+3. **🍽️ Kitchen** *(center stage)* — your live 3D Appetite Spirit or Chef Squad, **Camera** button, **🥄 3D Spoons Wardrobe & Chests**, **🎡 Gourmand Wheel & Passes** (and from Day 46: **Chef**, **Fridge**, **Culinary Album**, **☕ Cafe & Passes**, **🎖️ Yumshlen Hat**, and seasonal **🎉 Events**).
 4. **🌳 Tree** — the 20-tier **World Nest Tree**, your Nests, `🍯 Nectar` harvesting, **Forest Chests**, and (from Day 46) the Egg Incubator.
 5. **🎒 Backpack** — unified summary of all **4 treasures**, `💎 Diamond` top-ups, instant payouts, sortable **History Scroll**, and paginated RPG Inventory grid.
 

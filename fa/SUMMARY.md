@@ -11,7 +11,7 @@
 ## فاز ۱: درخت جادویی لانه‌ها و فروشگاه عسل
 
 * [درخت لانه‌ها (۲۰ طبقه)، صندوقچه‌های جنگلی و تضمین نگهبان](phase-1-nest-tree/world-nest-tree-and-chests.md)
-* [فروشگاه عسل، بازارچه لانه‌ها و اشتراک Gourmand-VIP](phase-1-nest-tree/honey-shop-nest-fair-and-vip.md)
+* [فروشگاه عسل، قاشق‌های سه‌بعدی، بازارچه لانه‌ها و Gourmand-VIP](phase-1-nest-tree/honey-shop-nest-fair-and-vip.md)
 
 ## فاز ۲: گرمخانه و تولد سرآشپزها
 

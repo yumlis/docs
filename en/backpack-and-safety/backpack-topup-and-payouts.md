@@ -45,13 +45,13 @@ To keep player fairs 100% protected from chargebacks and Stars refund abuse, Yum
 
 | ✅ Works IMMEDIATELY (Second 1!) | ⏳ Unlocks Automatically After `72 Hours` |
 | :--- | :--- |
-| • Opening all **5 Forest Chests** (`1,000 .. 80,000 💎`)<br/>• Getting the **`99 💎` Test-Drive**, **Gourmand-VIP (`299 💎`)** & **Barista Apron (`799 💎`)**<br/>• Picking up all **3 Housewarming Baskets** (`799 / 4,999 / 15,900 💎`)<br/>• **🕊️ Return to the Keeper (`760 💎`)** & handing Nectar to Keeper (`40 💎`)<br/>• Instant Pantry Nectar top-ups at **`60 💎`**<br/>• Hatching eggs in **your own** Nests & **listing your own items for sale** | • Withdrawing `💎 Diamonds` to your Solana wallet<br/>• Buying items **from other players** across player fairs:<br/>  — Honey Shop player shelves (`43–56 💎`),<br/>  — Nest Fair & Chef Fair,<br/>  — Cafe Counter, Relics & Collectible Skins,<br/>  — Rent-a-Nest & accepting sticker barter links |
+| • Opening all **5 Forest Chests** (`1,000 .. 80,000 💎`) & **Locked Master Spoon Chests (`199 💎`)**<br/>• Getting the **`99 💎` Test-Drive**, **Gourmand-VIP (`299 💎`)** & **Barista Apron (`799 💎`)**<br/>• Picking up all **3 Housewarming Baskets** (`799 / 4,999 / 15,900 💎`)<br/>• **🕊️ Return to the Keeper (`up to 760 💎`)** & handing Nectar to Keeper (`40 💎`)<br/>• Instant Pantry Nectar top-ups at **`60 💎`**<br/>• Hatching eggs in **your own** Nests & **listing your own items for sale** | • Withdrawing `💎 Diamonds` to your Solana wallet<br/>• Buying items **from other players** across player fairs:<br/>  — Honey Shop player shelves (`43–56 💎`),<br/>  — Unique 3D Spoons Shop, Nest Fair & Chef Fair,<br/>  — Cafe Counter, Relics & Collectible Skins,<br/>  — Rent-a-Nest & accepting sticker barter links |
 
 ---
 
 ## 🔒 Binding Your Solana Wallet & Instant Payouts (`0 Seconds`)
 
-Tap the **`↑`** arrow inside your `💎 Diamonds` card in Backpack anytime to withdraw unlocked crystals (from Friend Gifts or selling Nectar, Nests, Chefs, and Relics):
+Starting with the launch of Phase 1, tap the withdraw button inside your `💎 Diamonds` card in Backpack anytime to withdraw unlocked crystals (from Friend Gifts or selling Nectar, 3D Spoons, Nests, Chefs, and Relics):
 
 * **Payout Speed:** **instant (`0 days` hold)** once any 72-hour quarantine has expired!
 * **Minimum Withdrawal:** **`1,000 💎`** (`10 USD equivalent`).

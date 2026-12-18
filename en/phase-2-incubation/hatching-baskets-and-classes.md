@@ -14,7 +14,7 @@ Hatching a Yumli inside an open Nest slot happens **instantly (under 1 second)**
 {% step %}
 ### Step 1: Place the Egg & Reinforce Twigs (`3 + 2 = 5 🍯`)
 
-* **`3 🍯 Nectar`** — gently places a fresh egg into an open Nest slot *(note: laying your first egg permanently retires the `760 💎` Keeper return option on that Nest)*.
+* **`3 🍯 Nectar`** — gently places a fresh egg into an open Nest slot *(note: laying your first egg — and the start of Phase 2 — permanently retires the `up to 760 💎` Keeper return option on that Nest)*.
 * **`+2 🍯 Nectar`** — the **Reinforce Slot** checkbox (enabled by default), keeping twig strength at a pristine **`100%`**.
 
 {% hint style="warning" %}
@@ -63,11 +63,11 @@ In the very same Step 2 tap, either enjoy a surprise roll or hand-pick the exact
 
 ## 🌟 The Blessing of Genesis Egg #1 (`Tiers 1 – 16`)
 
-The **very first egg ever hatched** inside any Nest on high branches **`Tiers 1 – 16`** carries the ancient blessing of the Tree! You pay **only the base `5 🍯` Step 2 feed** (plus class choice if desired), while rarity rolls on your Tier's special Genesis table:
+The **very first egg ever hatched** inside any Nest on sturdy branches or the Tree Foundation (**`Tiers 1 – 16`**) carries the ancient blessing of the Tree! You pay **only the base `5 🍯` Step 2 feed** (plus class choice if desired), while rarity rolls on your Tier's special Genesis table:
 
 | Your Nest's Tier | Genesis Egg #1 Odds (`for just 5 🍯 feed!`) | World Cap Across the Entire Tree |
 | :--- | :--- | :--- |
-| **👑 Tiers 1 – 8 (Crown)** | **`100% 🌟 Legendary`!** | Strictly **`255`** Crown Genesis Legends |
+| **👑 Tiers 1 – 8 (Tree Foundation)** | **`100% 🌟 Legendary`!** | Strictly **`255`** Foundation Genesis Legends |
 | **💎 Tiers 9 – 10** | **`25% 🌟 Legendary` · `50% 🟣 Epic` · `25% 🔵 Rare`** | Up to **`192`** Genesis Legends *(strictly **`447`** Genesis Legends worldwide!)* |
 | **🥇 Tiers 11 – 12** | **`25% 🟣 Epic` · `55% 🔵 Rare` · `20% 🟢 Uncommon`** | Zero Common rolls (`0% Common`) |
 | **🥈 Tiers 13 – 14** | **`30% 🔵 Rare` · `50% 🟢 Uncommon` · `20% ⚪ Common`** | Strong head-start into `Rare` & `Uncommon` |

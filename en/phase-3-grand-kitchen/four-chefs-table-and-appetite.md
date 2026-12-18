@@ -10,7 +10,7 @@ Starting **Day 46**, the doors of the **Grand Kitchen** swing open to everyone w
 
 Your loyal **👻 Appetite Spirit** throws a grand welcome ritual for your first Chef:
 * hands over your entire Phase 1 **daily streak (`up to 1.25×`)**;
-* transfers every hat and outfit in your Wardrobe;
+* transfers every 3D Spoon, hat, and outfit in your Wardrobe (including spoons that boost Chef Luck and Appetite!);
 * pops open the **🫙 Locked Piggy Jar**, pouring your saved **`🪙 Yum Coins`** straight into your playable Kitchen balance;
 * and stays in your Kitchen forever as a helpful companion for free chill-mode scans!
 

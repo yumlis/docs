@@ -12,7 +12,7 @@ Nest owners across the Tree can flip on the **Host Neighbor Eggs** switch for an
 
 * **For Players Without a Nest:** tap **🪺 Rent-a-Nest**, pick any of the **5 Honey Baskets** and your desired class, adding just **`+2 🍯`** for the warm branch. Your Yumli hatches instantly and belongs **100% to you forever** (freely levelable, dressable, and tradable on the Chef Fair!).
 * **For Nest Owners (Passive Daily Honey!):** every time a guest hatches an egg on your branch, **`+1.8 🍯`** lands straight in your Backpack while your slot takes a normal 24-hour rest at full `100%` durability (zero wear and tear!).
-* **Top-Down Canopy Priority:** the guest queue always fills branches from top to bottom — **`Tiers 1–8`** first, followed by **`9–12`**, **`13–16`**, and **`17–20`** — rewarding upper-canopy gardeners with first priority!
+* **Rare-Tier Foundation Priority:** the guest queue always fills the rarest Tree Foundation and sturdy trunk branches first — **`Tiers 1–8`**, followed by **`9–12`**, **`13–16`**, and then the upper foliage **`17–20`** — rewarding rare-tier gardeners with first priority!
 
 ---
 

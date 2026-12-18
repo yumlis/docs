@@ -10,7 +10,7 @@ Quick answers to the most common questions from newcomers and seasoned **Yumlis*
 
 <summary>1. Do I need to download Yumlis from the App Store or Google Play?</summary>
 
-No! **Yumlis** runs directly in your mobile browser (`Safari` or `Chrome`) at **[app.yumlis.com](https://app.yumlis.com)** and connects seamlessly via **[@yumlis_bot](https://t.me/yumlis_bot)**. After your first meal scan, tap **Add to Home Screen** for a full-screen app experience and claim **`+100 🍪 Crumbs`** plus a free hat!
+No! **Yumlis** runs directly in your mobile browser (`Safari` or `Chrome`) at **[app.yumlis.com](https://app.yumlis.com)** and connects seamlessly via **[@yumlis_bot](https://t.me/yumlis_bot)**. After your first meal scan, tap **Add to Home Screen** for a full-screen app experience and claim **`+100 🍪 Crumbs`**, **`+1 🥐 Golden Croissant`**, plus a free hat!
 
 </details>
 
@@ -18,7 +18,7 @@ No! **Yumlis** runs directly in your mobile browser (`Safari` or `Chrome`) at **
 
 <summary>2. How do I get an Invite Key while doors are locked?</summary>
 
-Before **Day 46**, entry uses invite keys (`3` personal keys + `+3` bonus keys per pioneer). You can grab a spare key inside the **`🔑 Invite Keys & Squads`** topic of our official Telegram hub **[@yumlieq](https://t.me/yumlieq)** or jump in through a creator's `3–6 hour` open key window. Starting **Day 46**, entry opens freely for everyone!
+Before **Day 46**, entry uses invite keys: binding your account and snapping your first meal unlocks `3` personal Golden Keys (plus `+3` Super-Keys and `+50 🍪` from the social combo in *Friends*). Posting a short `#yumlis` video also unlocks a `2-hour` open link for all your viewers and enters the weekly `20,000 💎` contest, while partnered creators open `3–6 hour` flash windows. You can also grab a spare key anytime inside **`🔑 Invite Keys & Squads`** in **[@yumlieq](https://t.me/yumlieq)**. Starting **Day 46**, entry opens freely for everyone!
 
 </details>
 
@@ -26,7 +26,7 @@ Before **Day 46**, entry uses invite keys (`3` personal keys + `+3` bonus keys p
 
 <summary>3. Can I play 100% for free?</summary>
 
-Absolutely! With your free **👻 Appetite Spirit**, you enjoy up to **`6` AI meal scans per day** (`4` base + `+2` for Stories), **🌶️ Spicy Roast** mode, **`??? kcal`** guessing duels with friends, unlimited diary logging across `50,000+` dishes, `🍪 Crumb` outfits, Page 1 of the Culinary Album (`9/9`), and the 45-day **Pioneer Diary**.
+Absolutely! With your free **👻 Appetite Spirit**, you enjoy up to **`6` AI meal scans per day** (`4` base + `+2` for Stories), **🌶️ Spicy Roast** mode, the 12-style Story constructor with **`??? kcal`** guessing duels, unlimited diary logging across `50,000+` dishes, Cozy 3D Spoon Chests for `300 🍪 Crumbs`, Page 1 of the Culinary Album (`9/9`), and the 45-day **Pioneer Diary**.
 
 </details>
 
@@ -40,17 +40,17 @@ Forest Chests drop in scarce waves rather than sitting open 24/7. Whenever a wav
 
 <details>
 
-<summary>5. Can a 1,000 💎 Basic Chest really roll Crown Tiers 1–8 or 8 egg slots?</summary>
+<summary>5. Can a 1,000 💎 Basic Chest really roll Tree Foundation Tiers 1–8 or 8 egg slots?</summary>
 
-Yes! Every `1,000 💎` Basic Chest rolls under the provably fair Mystery Seal across **all Tiers 1–20** — in fact, Crown Peak branches (`Tiers 1–8` with `100% Legendary` Genesis Eggs!) drop **exclusively** from the Basic Chest. Any chest can also roll a legendary **8-slot Grand Incubator** (`1 in 1,000` in Basic, up to `3%` in Diamond).
+Yes! Every `1,000 💎` Basic Chest rolls under the provably fair Mystery Seal across **all Tiers 1–20** — in fact, the 255 rarest Tree Foundation spots (`Tiers 1–8`, catching `🍯 Nectar` from the entire canopy above + `100% Legendary` Genesis Eggs!) drop **exclusively** from the Basic Chest. Any chest can also roll a legendary **8-slot Grand Incubator** (`1 in 1,000` in Basic, up to `3%` in Diamond).
 
 </details>
 
 <details>
 
-<summary>6. How does "Return to the Keeper (760 💎)" work?</summary>
+<summary>6. How does "Return to the Keeper (up to 760 💎)" work?</summary>
 
-As long as a purchased Nest is **completely untouched** (you haven't collected any `🍯 Nectar` or placed an egg inside), tapping **🕊️ Return to the Keeper** returns **`760 💎`** to your balance immediately. Once you harvest honey or lay your first egg, the Nest stays alive permanently and can be traded on the Nest Fair (`from 800 💎`).
+During Phase 1, as long as a purchased Nest is **completely untouched** (you haven't collected any `🍯 Nectar`, haven't listed it on the Fair, and haven't placed an egg inside), **🕊️ Return to the Keeper** returns **`up to 760 💎`** to your balance immediately. Once you harvest honey, list the Nest on the Fair, or lay your first egg (and from Phase 2 onward), the Nest stays alive permanently and trades freely on the Nest Fair (`from 800 💎`).
 
 </details>
 
@@ -74,7 +74,7 @@ Never! Every chef in Yumlis is **100% immortal**. They never die, never lose lev
 
 <summary>9. Why can't I buy from another player right after topping up with Telegram Stars?</summary>
 
-Topping up via Telegram Stars (or regional bank QR) starts a **72-hour safety quarantine**: all direct game purchases (Forest Chests, Passes, Housewarming Baskets, `60 💎` Pantry Nectar, `760 💎` Keeper Return) work **from second one**, while buying from other players on fairs and Solana payouts unlock automatically after `72 hours`. Direct crypto top-ups on `app.yumlis.com` have **`0 seconds`** of quarantine.
+Topping up via Telegram Stars (or regional bank QR) starts a **72-hour safety quarantine**: all direct game purchases (Forest Chests, Master Spoon Chests `199 💎`, Passes, Housewarming Baskets, `60 💎` Pantry Nectar, `up to 760 💎` Keeper Return) work **from second one**, while buying from other players on fairs and Solana payouts unlock automatically after `72 hours`. Direct crypto top-ups on `app.yumlis.com` have **`0 seconds`** of quarantine.
 
 </details>
 
@@ -110,7 +110,7 @@ Bookmark these verified addresses and never trust look-alike links:
 ## 🛡️ Three Golden Anti-Scam Rules
 
 {% hint style="danger" %}
-1. **Zero Peer-to-Peer Trades in DMs:** the Honey Shop, Nest Fair, Chef Fair, and Cafe Counter operate **exclusively inside `app.yumlis.com`**. Never send funds to strangers in DMs for "invite keys," "discounted chests," or "rare nests."
+1. **Zero Peer-to-Peer Trades in DMs:** the Honey Shop, Unique 3D Spoons Shop, Nest Fair, Chef Fair, and Cafe Counter operate **exclusively inside `app.yumlis.com`**. Never send funds to strangers in DMs for "invite keys," "discounted chests," or "rare nests."
 2. **Beware Fake Tokens Before Day 46:** the official **`$YUM`** Solana token launches **strictly on Day 46**. Any token claiming to be `YUM` or `YUMLIS` on DEXs before our official Day 46 announcement in `📢 Announcements & Drop Siren` is **100% a scam**!
 3. **Keepers Never DM You First:** Yumlis admins and Keepers will never message you first asking for your wallet seed phrase, Telegram login codes, or "verification transfers."
 {% endhint %}

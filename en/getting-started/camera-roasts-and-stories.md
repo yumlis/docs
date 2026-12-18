@@ -8,10 +8,10 @@ At the heart of **Yumlis** is a 2-second AI camera that turns your everyday brea
 
 ## 👻 The Appetite Spirit & Daily Camera Quotas
 
-Right from minute one, a free 3D guardian — the **👻 Appetite Spirit** — moves into your Kitchen. Tap or tickle it for **`+5 🍪 Crumbs` a day**, watch its body comically morph based on your last 72 hours of meals, dress it up in hats, and hear its verdict on every plate.
+Right from minute one, a free 3D guardian — the **👻 Appetite Spirit** — moves into your Kitchen. Tap or tickle it for **`+5 🍪 Crumbs` a day**, watch its body comically morph based on your last 72 hours of meals, equip collectible **🥄 3D Spoons** with real gameplay perks, and hear its verdict on every plate.
 
-* Every player starts free with **`4` AI camera scans per day** + **`+2` bonus scans** the instant you share a meal postcard to Stories (up to **`6` AI scans/day**).
-* Your first **3 unique meals each day** award up to **`30 🍪 Crumbs`** for outfits and decor.
+* Every player starts free with **`4` AI camera scans per day** + **`+2` bonus scans** the instant you share a meal postcard to Stories (up to **`6` AI scans/day** — and equipping a *Grand Taster's Crystal Spoon* adds another `+1` to `+6` daily scans on top!).
+* Your first **3 unique meals each day** award up to **`30 🍪 Crumbs`** for Wardrobe chests, spoons, and decor.
 * **Manual text search (`50,000+` global dishes) and barcode logging** for your personal meal diary are **100% unlimited**!
 
 ### Daily AI Camera Quotas Across Kitchen Tiers
@@ -52,11 +52,14 @@ Flip the switch and your cute pocket chef turns into a ruthless Friday-night res
 
 ---
 
-## 🫣 The Viral Stories Duel: "Bet You Can't Guess `??? kcal`"
+## 🫣 12-Style Story Mini-Constructor & "Bet You Can't Guess `??? kcal`"
 
-Tap **Share** after any meal scan — Yumlis generates a sleek `1080×1920` Story card and **automatically copies your personal link to your clipboard**, ready to paste straight into an Instagram or Telegram Link Sticker.
+Tap **Share** after any meal scan — Yumlis's **12-style borderless Story Mini-Constructor** builds a sleek `1080×1920` postcard featuring your 3D character, equipped 3D Spoon, and real meal rewards, while **automatically copying your personal link to your clipboard** for an Instagram or Telegram Link Sticker.
 
-Choose between two card modes in 1 tap:
+Customize your postcard right before sharing:
+* tap the **🎲 Dice** button to reroll your character's 3D pose and visual layout across 12 borderless styles;
+* toggle the **roast punchline** and **QR code** (`Web` or `Telegram` invite link) on or off;
+* choose between two interactive card modes in 1 tap:
 
 1. **📖 Open Roast** — dish name, macros, and punchline are visible immediately so friends tap through to test how the Spirit roasts *their* plate.
 2. **🫣 Secret Mystery (`??? kcal`)** — the calorie count is hidden under a golden scratch bar: *"Bet you won't guess!"*.
