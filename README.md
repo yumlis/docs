@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="en/.gitbook/assets/logo-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="en/.gitbook/assets/logo-light.png">
-  <img alt="Yumlis" src="en/.gitbook/assets/logo-light.png" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumlis/docs/main/en/.gitbook/assets/logo-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yumlis/docs/main/en/.gitbook/assets/logo-light.png">
+  <img alt="Yumlis" src="https://raw.githubusercontent.com/yumlis/docs/main/en/.gitbook/assets/logo-light.png" width="300">
 </picture>
 
 # 📖 Yumlis — Official Player Encyclopedia
